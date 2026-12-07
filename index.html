@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Mana Digital Help offers resume creation, Excel and data entry, PDF conversion, and document formatting in Telugu and English.">
+<meta name="theme-color" content="#102a43">
+<title>Mana Digital Help | మన డిజిటల్ హెల్ప్</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--teal:#0f9d8a;--ink:#183247;--muted:#607487;--paper:#f5f8fb;--white:#fff;--line:#e2eaf0;--gold:#f5b942}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);line-height:1.15}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--teal));display:grid;place-items:center;color:white;font-size:20px}
+.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.3px}
+.links{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:650}.links a:hover{color:var(--teal)}
+.actions{display:flex;gap:9px;align-items:center}.lang{border:1px solid var(--line);background:white;border-radius:10px;padding:9px 12px;font-weight:700;color:var(--navy);cursor:pointer}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--teal);color:white;border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer;box-shadow:0 7px 18px #0f9d8a25;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(.96)}.btn.secondary{background:white;color:var(--navy);border:1px solid var(--line);box-shadow:none}.btn.dark{background:var(--navy)}
+.hero{background:radial-gradient(circle at 85% 20%,#1d789055,transparent 32%),linear-gradient(125deg,#102a43,#164c68);color:white;padding:78px 0 72px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;background:#ffffff18;border:1px solid #ffffff35;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:750;letter-spacing:.5px;color:#c7f7ed}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:18px 0 18px;letter-spacing:-1.7px}.hero p{font-size:18px;color:#d5e5ee;max-width:620px;margin:0 0 26px}
+.hero .btn.secondary{background:#ffffff12;color:white;border-color:#ffffff50}
+.hero-visual{background:#ffffff12;border:1px solid #ffffff30;border-radius:24px;padding:24px;box-shadow:0 25px 70px #061a2c55}
+.visual-top{display:flex;justify-content:space-between;align-items:center;color:#d5e5ee;font-size:13px;margin-bottom:18px}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;background:#ffffff75;border-radius:50%}
+.task{background:white;color:var(--ink);padding:15px;border-radius:15px;margin:11px 0;display:flex;align-items:center;gap:13px}.task-icon{width:42px;height:42px;border-radius:12px;background:#e8f6f3;display:grid;place-items:center;font-size:21px}.task strong{display:block}.task small{color:var(--muted)}
+.trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:25px;color:#d7e8ef;font-size:13px}.trust span:before{content:"✓";color:#7be0c5;font-weight:900;margin-right:7px}
+section{padding:72px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 36px}.kicker{color:var(--teal);font-size:12px;font-weight:850;letter-spacing:1.2px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,38px);line-height:1.15;color:var(--navy);margin:9px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 25px #16324a08;display:flex;flex-direction:column;min-height:255px}.card .icon{font-size:28px;margin-bottom:12px}.card h3{margin:0 0 8px;color:var(--navy);font-size:18px}.card p{margin:0 0 18px;color:var(--muted);font-size:14px;flex:1}.card a{color:var(--teal);font-weight:800;font-size:14px}
+.band{background:#eaf3f7}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:white;border-radius:16px;padding:22px;border:1px solid var(--line)}.num{width:34px;height:34px;border-radius:11px;background:#e4f5f1;color:#087b6c;display:grid;place-items:center;font-weight:900}.step h3{margin:13px 0 5px;color:var(--navy)}.step p{margin:0;color:var(--muted);font-size:14px}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}.contact-info{background:var(--navy);color:white;border-radius:20px;padding:27px}.contact-info h3{font-size:24px;margin:0 0 10px}.contact-info p{color:#d5e5ee}.contact-info li{margin:12px 0;color:#e4f0f5}.form{background:white;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px #16324a08}
+label{display:block;font-size:13px;font-weight:750;color:var(--navy);margin:0 0 6px}input,select,textarea{width:100%;border:1px solid #d8e2e9;border-radius:10px;padding:12px 13px;font:inherit;color:var(--ink);background:#fff;margin-bottom:15px}textarea{min-height:105px;resize:vertical}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fine{font-size:12px;color:var(--muted);margin:10px 0 0}
+footer{background:#0b2032;color:#d5e5ee;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot small{color:#a9bfcc}
+.notice{background:#fff7e6;border:1px solid #f3d99d;color:#74521a;border-radius:12px;padding:13px 15px;font-size:13px;margin-top:20px}
+@media(max-width:850px){.links{display:none}.hero-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:58px 0}.hero-visual{max-width:520px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.nav{height:64px}.brand{font-size:14px}.logo{width:37px;height:37px}.actions .btn{display:none}.hero p{font-size:16px}.cards,.steps,.form-row{grid-template-columns:1fr}section{padding:55px 0}.card{min-height:0}.foot{display:block}.foot small{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">మ</span><span>Mana Digital Help<small>మన డిజిటల్ హెల్ప్</small></span></a>
+<nav class="links"><a href="#services" data-en="Services" data-te="సేవలు">Services</a><a href="#how" data-en="How it works" data-te="ఎలా పనిచేస్తుంది">How it works</a><a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a></nav>
+<div class="actions"><button class="lang" id="langBtn" type="button">తెలుగు</button><a class="btn" href="#contact" data-en="Get a quote" data-te="ధర తెలుసుకోండి">Get a quote</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow" data-en="SIMPLE • RELIABLE • ONLINE" data-te="సులభం • నమ్మకం • ఆన్‌లైన్">SIMPLE • RELIABLE • ONLINE</span>
+<h1 data-en="Your everyday digital work, made easier." data-te="మీ రోజువారీ డిజిటల్ పనులు ఇప్పుడు మరింత సులభం.">Your everyday digital work, made easier.</h1>
+<p data-en="Resume updates, Excel work, PDF conversion and document formatting — friendly support in Telugu and English." data-te="రెజ్యూమే, ఎక్సెల్ పనులు, PDF మార్పిడి, డాక్యుమెంట్ ఫార్మాటింగ్ — తెలుగు మరియు ఇంగ్లీష్‌లో స్నేహపూర్వక సేవ.">Resume updates, Excel work, PDF conversion and document formatting — friendly support in Telugu and English.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#contact" data-en="Request a service →" data-te="సేవ కోసం అడగండి →">Request a service →</a><a class="btn secondary" href="#services" data-en="Explore services" data-te="సేవలను చూడండి">Explore services</a></div>
+<div class="trust"><span data-en="Telugu + English support" data-te="తెలుగు + ఇంగ్లీష్ సపోర్ట్">Telugu + English support</span><span data-en="Clear quote before work" data-te="పని ముందు ధర వివరాలు">Clear quote before work</span><span data-en="Online service" data-te="ఆన్‌లైన్ సేవ">Online service</span></div>
+</div>
+<div class="hero-visual"><div class="visual-top"><strong data-en="Your task list" data-te="మీ పనుల జాబితా">Your task list</strong><span class="dots"><i></i><i></i><i></i></span></div>
+<div class="task"><span class="task-icon">📄</span><span><strong data-en="Resume refresh" data-te="రెజ్యూమే అప్‌డేట్">Resume refresh</strong><small data-en="Clean, professional formatting" data-te="చక్కని ప్రొఫెషనల్ ఫార్మాటింగ్">Clean, professional formatting</small></span></div>
+<div class="task"><span class="task-icon">📊</span><span><strong data-en="Excel & data entry" data-te="ఎక్సెల్ & డేటా ఎంట్రీ">Excel & data entry</strong><small data-en="Organised sheets and data" data-te="క్రమబద్ధమైన షీట్లు మరియు డేటా">Organised sheets and data</small></span></div>
+<div class="task"><span class="task-icon">📎</span><span><strong data-en="PDF & documents" data-te="PDF & డాక్యుమెంట్లు">PDF & documents</strong><small data-en="Convert, merge and format" data-te="కన్వర్ట్, మెర్జ్ మరియు ఫార్మాట్">Convert, merge and format</small></span></div>
+</div></div></section>
+<section id="services"><div class="wrap"><div class="section-head"><span class="kicker" data-en="WHAT WE DO" data-te="మా సేవలు">WHAT WE DO</span><h2 data-en="Practical help for your digital tasks" data-te="మీ డిజిటల్ పనులకు ఉపయోగకరమైన సహాయం">Practical help for your digital tasks</h2><p data-en="Choose a service and tell us what you need. We’ll confirm the scope, price and delivery time before starting." data-te="మీకు కావలసిన సేవను ఎంచుకుని వివరాలు పంపండి. పని ప్రారంభించే ముందు ధర మరియు సమయం తెలియజేస్తాము.">Choose a service and tell us what you need. We’ll confirm the scope, price and delivery time before starting.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🧾</div><h3 data-en="Resume & CV" data-te="రెజ్యూమే & CV">Resume & CV</h3><p data-en="New resume creation, editing, formatting and role-focused improvements." data-te="కొత్త రెజ్యూమే తయారీ, ఎడిటింగ్, ఫార్మాటింగ్ మరియు ఉద్యోగానికి తగిన మార్పులు.">New resume creation, editing, formatting and role-focused improvements.</p><a href="#contact" data-en="Enquire →" data-te="వివరాలు అడగండి →">Enquire →</a></article>
+<article class="card"><div class="icon">📊</div><h3 data-en="Excel & Data Entry" data-te="ఎక్సెల్ & డేటా ఎంట్రీ">Excel & Data Entry</h3><p data-en="Data entry, cleanup, sorting, basic formulas and spreadsheet formatting." data-te="డేటా ఎంట్రీ, డేటా శుభ్రపరచడం, సార్టింగ్, బేసిక్ ఫార్ములాలు మరియు షీట్ ఫార్మాటింగ్.">Data entry, cleanup, sorting, basic formulas and spreadsheet formatting.</p><a href="#contact" data-en="Enquire →" data-te="వివరాలు అడగండి →">Enquire →</a></article>
+<article class="card"><div class="icon">📎</div><h3 data-en="PDF Services" data-te="PDF సేవలు">PDF Services</h3><p data-en="PDF to Word, Word to PDF, merge, split, compress and page arrangement." data-te="PDF నుంచి Word, Word నుంచి PDF, మెర్జ్, స్ప్లిట్, కంప్రెస్ మరియు పేజీల క్రమం.">PDF to Word, Word to PDF, merge, split, compress and page arrangement.</p><a href="#contact" data-en="Enquire →" data-te="వివరాలు అడగండి →">Enquire →</a></article>
+<article class="card"><div class="icon">✍️</div><h3 data-en="Document Formatting" data-te="డాక్యుమెంట్ ఫార్మాటింగ్">Document Formatting</h3><p data-en="Typing, proofreading, layout cleanup and professional document formatting." data-te="టైపింగ్, ప్రూఫ్ రీడింగ్, లేఅవుట్ సరిచేయడం మరియు ప్రొఫెషనల్ ఫార్మాటింగ్.">Typing, proofreading, layout cleanup and professional document formatting.</p><a href="#contact" data-en="Enquire →" data-te="వివరాలు అడగండి →">Enquire →</a></article>
+</div></div></section>
+<section class="band" id="how"><div class="wrap"><div class="section-head"><span class="kicker" data-en="HOW IT WORKS" data-te="పని చేసే విధానం">HOW IT WORKS</span><h2 data-en="Three simple steps" data-te="మూడు సులభమైన దశలు">Three simple steps</h2><p data-en="No complicated process. Tell us what you need and we’ll guide you." data-te="క్లిష్టమైన విధానం లేదు. మీ అవసరం చెప్పండి, మేము సహాయం చేస్తాము.">No complicated process. Tell us what you need and we’ll guide you.</p></div>
+<div class="steps"><div class="step"><div class="num">1</div><h3 data-en="Send your request" data-te="మీ అభ్యర్థన పంపండి">Send your request</h3><p data-en="Choose a service and describe the task through the enquiry form." data-te="సేవను ఎంచుకుని ఫారమ్‌లో మీ పని వివరించండి.">Choose a service and describe the task through the enquiry form.</p></div><div class="step"><div class="num">2</div><h3 data-en="Confirm price & time" data-te="ధర & సమయం నిర్ధారించండి">Confirm price & time</h3><p data-en="We’ll review the details and confirm the price and expected delivery." data-te="వివరాలు పరిశీలించి ధర మరియు డెలివరీ సమయం తెలియజేస్తాము.">We’ll review the details and confirm the price and expected delivery.</p></div><div class="step"><div class="num">3</div><h3 data-en="Receive your files" data-te="మీ ఫైళ్లను పొందండి">Receive your files</h3><p data-en="After you approve the quote, we complete the work and share the files." data-te="మీరు ధర అంగీకరించిన తర్వాత పని పూర్తి చేసి ఫైళ్లను పంపిస్తాము.">After you approve the quote, we complete the work and share the files.</p></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><span class="kicker" data-en="LET’S GET STARTED" data-te="ప్రారంభిద్దాం">LET’S GET STARTED</span><h2 data-en="Tell us what you need" data-te="మీకు ఏ సేవ కావాలో చెప్పండి">Tell us what you need</h2><p data-en="Send an enquiry. We’ll get back to you with the next steps." data-te="మీ అభ్యర్థన పంపండి. తదుపరి వివరాలతో మిమ్మల్ని సంప్రదిస్తాము.">Send an enquiry. We’ll get back to you with the next steps.</p></div>
+<div class="contact-grid"><aside class="contact-info"><h3 data-en="Mana Digital Help" data-te="మన డిజిటల్ హెల్ప్">Mana Digital Help</h3><p data-en="Digital tasks made simpler, with support in the language you’re comfortable with." data-te="మీకు సౌకర్యమైన భాషలో డిజిటల్ పనులకు సులభమైన సహాయం.">Digital tasks made simpler, with support in the language you’re comfortable with.</p><ul><li data-en="Telugu and English" data-te="తెలుగు మరియు ఇంగ్లీష్">Telugu and English</li><li data-en="Online enquiries from anywhere in India" data-te="భారతదేశం అంతటా ఆన్‌లైన్ అభ్యర్థనలు">Online enquiries from anywhere in India</li><li data-en="Price confirmed before work begins" data-te="పని ప్రారంభానికి ముందు ధర నిర్ధారణ">Price confirmed before work begins</li></ul><div class="notice" data-en="Please do not send passwords, OTPs, bank details or highly sensitive personal documents." data-te="పాస్‌వర్డ్‌లు, OTPలు, బ్యాంక్ వివరాలు లేదా అత్యంత సున్నితమైన వ్యక్తిగత పత్రాలు పంపవద్దు.">Please do not send passwords, OTPs, bank details or highly sensitive personal documents.</div></aside>
+<form class="form" id="enquiryForm"><div class="form-row"><div><label for="name" data-en="Your name" data-te="మీ పేరు">Your name</label><input id="name" name="name" required placeholder="Name / పేరు"></div><div><label for="contactway" data-en="Your phone or email" data-te="ఫోన్ లేదా ఇమెయిల్">Your phone or email</label><input id="contactway" name="contactway" required placeholder="Phone / Email"></div></div>
+<label for="service" data-en="Service required" data-te="కావలసిన సేవ">Service required</label><select id="service" name="service" required><option value="">Choose a service / సేవ ఎంచుకోండి</option><option>Resume & CV</option><option>Excel & Data Entry</option><option>PDF Services</option><option>Document Formatting</option><option>Other</option></select>
+<label for="details" data-en="Describe your task" data-te="మీ పని వివరించండి">Describe your task</label><textarea id="details" name="details" required placeholder="What do you need help with? / మీకు ఏ సహాయం కావాలి?"></textarea>
+<button class="btn dark" type="submit" data-en="Prepare WhatsApp enquiry →" data-te="WhatsApp అభ్యర్థన సిద్ధం చేయండి →">Prepare WhatsApp enquiry →</button><p class="fine" data-en="This demo form opens WhatsApp after you add your business number in the website settings. It does not store submitted information." data-te="మీ వ్యాపార WhatsApp నంబర్‌ను వెబ్‌సైట్ సెట్టింగ్స్‌లో జోడించిన తర్వాత ఈ ఫారమ్ WhatsApp తెరుస్తుంది. వివరాలు వెబ్‌సైట్‌లో నిల్వ చేయబడవు.">This demo form opens WhatsApp after you add your business number in the website settings. It does not store submitted information.</p></form></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>Mana Digital Help | మన డిజిటల్ హెల్ప్</strong><br><small data-en="Helpful digital services, made simple." data-te="డిజిటల్ సేవలు ఇప్పుడు సులభంగా.">Helpful digital services, made simple.</small></div><small>© <span id="year"></span> Mana Digital Help. All rights reserved.</small></div></footer>
+<script>
+// IMPORTANT: Replace this with your WhatsApp number including country code, digits only.
+// Example for India: 919876543210
+const BUSINESS_WHATSAPP = "91XXXXXXXXXX";
+
+let currentLang = "en";
+const langBtn = document.getElementById("langBtn");
+langBtn.addEventListener("click", () => {
+  currentLang = currentLang === "en" ? "te" : "en";
+  document.documentElement.lang = currentLang;
+  document.querySelectorAll("[data-en]").forEach(el => {
+    el.textContent = el.dataset[currentLang];
+  });
+  langBtn.textContent = currentLang === "en" ? "తెలుగు" : "English";
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("enquiryForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const number = BUSINESS_WHATSAPP.replace(/\D/g, "");
+  if (!number || number.endsWith("XXXXXXXXXX") || number.length < 10) {
+    alert("Website setup needed: add your WhatsApp number in index.html (BUSINESS_WHATSAPP) before publishing.");
+    return;
+  }
+  const f = new FormData(e.target);
+  const message = `Hello Mana Digital Help,%0AName: ${encodeURIComponent(f.get("name"))}%0AContact: ${encodeURIComponent(f.get("contactway"))}%0AService: ${encodeURIComponent(f.get("service"))}%0ADetails: ${encodeURIComponent(f.get("details"))}`;
+  window.open(`https://wa.me/${number}?text=${message}`, "_blank", "noopener");
+});
+</script>
+</body></html>
